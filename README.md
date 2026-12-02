@@ -37,6 +37,8 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 
 ## ✍️ On my blog:
 
+- [Exploring Oracle AI Database Features with Python](https://medium.com/@johnidouglasmarangon/exploring-oracle-ai-database-features-with-python-94bacba04a0d)
+- [How to Connect Python to Oracle AI Database](https://medium.com/@johnidouglasmarangon/how-to-connect-python-to-oracle-ai-database-bb9350348639)
 - [Useful Python Tips and Tricks — #11](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-11-8c6386c38206)
 - [Useful Python Tips and Tricks — #10](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-10-06f78bb90927)
 - [Using the gcloud MCP Server to Inspect and Analyze Your Google Cloud Infrastructure](https://medium.com/@johnidouglasmarangon/using-the-gcloud-mcp-server-to-inspect-and-analyze-your-google-cloud-infrastructure-464be3f7e891)
@@ -45,8 +47,6 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 - [SQL Sessions: Common Table Expressions, from Basics to Recursion](https://medium.com/@johnidouglasmarangon/sql-sessions-common-table-expressions-from-basics-to-recursion-f383b8a716e7)
 - [Solving the N+1 Query Problem in Drizzle ORM: A Practical Guide](https://medium.com/@johnidouglasmarangon/solving-the-n-1-query-problem-in-drizzle-orm-a-practical-guide-50d1c244d970)
 - [Testing GitHub Actions Locally with act: Stop Committing Just to Debug](https://medium.com/@johnidouglasmarangon/testing-github-actions-locally-with-act-stop-committing-just-to-debug-b0b2de59e212)
-- [Building Real CLIs with Python’s argparse: From a Single Flag to Subcommands](https://medium.com/@johnidouglasmarangon/building-real-clis-with-pythons-argparse-from-a-single-flag-to-subcommands-ef8f5a2513c6)
-- [Using NGINX as an API Gateway](https://medium.com/@johnidouglasmarangon/using-nginx-as-an-api-gateway-5e75ff6101ce)
 
 ## 🎙️ My Open Source Project
 
