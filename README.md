@@ -37,6 +37,7 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 
 ## ✍️ On my blog:
 
+- [Useful Python Tips and Tricks — #12](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-12-cdde2afe5ec5)
 - [Exploring Oracle AI Database Features with Python](https://medium.com/@johnidouglasmarangon/exploring-oracle-ai-database-features-with-python-94bacba04a0d)
 - [How to Connect Python to Oracle AI Database](https://medium.com/@johnidouglasmarangon/how-to-connect-python-to-oracle-ai-database-bb9350348639)
 - [Useful Python Tips and Tricks — #11](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-11-8c6386c38206)
@@ -46,7 +47,6 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 - [Charge Once, Retry Forever: Idempotency Keys in Python with FastAPI and Redis](https://medium.com/@johnidouglasmarangon/charge-once-retry-forever-idempotency-keys-in-python-with-fastapi-and-redis-8c4534137974)
 - [SQL Sessions: Common Table Expressions, from Basics to Recursion](https://medium.com/@johnidouglasmarangon/sql-sessions-common-table-expressions-from-basics-to-recursion-f383b8a716e7)
 - [Solving the N+1 Query Problem in Drizzle ORM: A Practical Guide](https://medium.com/@johnidouglasmarangon/solving-the-n-1-query-problem-in-drizzle-orm-a-practical-guide-50d1c244d970)
-- [Testing GitHub Actions Locally with act: Stop Committing Just to Debug](https://medium.com/@johnidouglasmarangon/testing-github-actions-locally-with-act-stop-committing-just-to-debug-b0b2de59e212)
 
 ## 🎙️ My Open Source Project
 
