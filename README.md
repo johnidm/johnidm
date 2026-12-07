@@ -37,6 +37,9 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 
 ## ✍️ On my blog:
 
+- [Useful Python Tips and Tricks — #14](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-14-6095a104965d)
+- [How I Use AI Agents to Write Code and Improve My Skills as a Developer](https://medium.com/@johnidouglasmarangon/how-i-use-ai-agents-to-write-code-and-improve-my-skills-as-a-developer-6aa11a3bcbef)
+- [Useful Python Tips and Tricks — #13](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-13-acc3353e96ae)
 - [Useful Python Tips and Tricks — #12](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-12-cdde2afe5ec5)
 - [Exploring Oracle AI Database Features with Python](https://medium.com/@johnidouglasmarangon/exploring-oracle-ai-database-features-with-python-94bacba04a0d)
 - [How to Connect Python to Oracle AI Database](https://medium.com/@johnidouglasmarangon/how-to-connect-python-to-oracle-ai-database-bb9350348639)
@@ -44,9 +47,6 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 - [Useful Python Tips and Tricks — #10](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-10-06f78bb90927)
 - [Using the gcloud MCP Server to Inspect and Analyze Your Google Cloud Infrastructure](https://medium.com/@johnidouglasmarangon/using-the-gcloud-mcp-server-to-inspect-and-analyze-your-google-cloud-infrastructure-464be3f7e891)
 - [Database Sharding Explained: A Hands-On Guide with Python, FastAPI, and SQLite](https://medium.com/@johnidouglasmarangon/database-sharding-explained-a-hands-on-guide-with-python-fastapi-and-sqlite-bf3d145369ff)
-- [Charge Once, Retry Forever: Idempotency Keys in Python with FastAPI and Redis](https://medium.com/@johnidouglasmarangon/charge-once-retry-forever-idempotency-keys-in-python-with-fastapi-and-redis-8c4534137974)
-- [SQL Sessions: Common Table Expressions, from Basics to Recursion](https://medium.com/@johnidouglasmarangon/sql-sessions-common-table-expressions-from-basics-to-recursion-f383b8a716e7)
-- [Solving the N+1 Query Problem in Drizzle ORM: A Practical Guide](https://medium.com/@johnidouglasmarangon/solving-the-n-1-query-problem-in-drizzle-orm-a-practical-guide-50d1c244d970)
 
 ## 🎙️ My Open Source Project
 
