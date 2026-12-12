@@ -37,6 +37,7 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 
 ## ✍️ On my blog:
 
+- [Understanding Multi-Tenancy: Building a Multi-Tenant Application with Python](https://medium.com/@johnidouglasmarangon/understanding-multi-tenancy-building-a-multi-tenant-application-with-python-a6c588464123)
 - [Python Libraries for Testing, Typing, Resilience, and Everyday Tooling](https://medium.com/@johnidouglasmarangon/python-libraries-for-testing-typing-resilience-and-everyday-tooling-38f39a0d63d8)
 - [Python Libraries for Background Jobs, Web Apps, and Caching](https://medium.com/@johnidouglasmarangon/python-libraries-for-background-jobs-web-apps-and-caching-372d078117b2)
 - [Useful Python Tips and Tricks — #14](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-14-6095a104965d)
@@ -46,7 +47,6 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 - [Exploring Oracle AI Database Features with Python](https://medium.com/@johnidouglasmarangon/exploring-oracle-ai-database-features-with-python-94bacba04a0d)
 - [How to Connect Python to Oracle AI Database](https://medium.com/@johnidouglasmarangon/how-to-connect-python-to-oracle-ai-database-bb9350348639)
 - [Useful Python Tips and Tricks — #11](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-11-8c6386c38206)
-- [Useful Python Tips and Tricks — #10](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-10-06f78bb90927)
 
 ## 🎙️ My Open Source Project
 
