@@ -37,6 +37,7 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 
 ## ✍️ On my blog:
 
+- [Understanding React Hooks: From useState to Custom Hooks](https://medium.com/@johnidouglasmarangon/understanding-react-hooks-from-usestate-to-custom-hooks-054679557c6c)
 - [How Internet Radio Streaming Works: Lessons from Building Antenna.show](https://medium.com/@johnidouglasmarangon/how-internet-radio-streaming-works-lessons-from-building-antenna-show-5bc1b966c0db)
 - [Understanding Multi-Tenancy: Building a Multi-Tenant Application with Python](https://medium.com/@johnidouglasmarangon/understanding-multi-tenancy-building-a-multi-tenant-application-with-python-a6c588464123)
 - [Python Libraries for Testing, Typing, Resilience, and Everyday Tooling](https://medium.com/@johnidouglasmarangon/python-libraries-for-testing-typing-resilience-and-everyday-tooling-38f39a0d63d8)
@@ -46,7 +47,6 @@ He enjoys turning complex technical challenges into pragmatic, scalable solution
 - [Useful Python Tips and Tricks — #13](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-13-acc3353e96ae)
 - [Useful Python Tips and Tricks — #12](https://medium.com/@johnidouglasmarangon/useful-python-tips-and-tricks-12-cdde2afe5ec5)
 - [Exploring Oracle AI Database Features with Python](https://medium.com/@johnidouglasmarangon/exploring-oracle-ai-database-features-with-python-94bacba04a0d)
-- [How to Connect Python to Oracle AI Database](https://medium.com/@johnidouglasmarangon/how-to-connect-python-to-oracle-ai-database-bb9350348639)
 
 ## 🎙️ My Open Source Project
 
